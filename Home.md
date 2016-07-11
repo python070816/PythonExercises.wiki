@@ -1,6 +1,6 @@
-**[[WEEK 1: Getting up to Speed:|Week1A]]**
-* Wed Jul 13: Arrays (Tuples, Lists, Dictionaries), Strings, Linked Lists, Stacks, Queues
-* Fri Jul 15: Trees, Graphs, Bit Manipulation
+**WEEK 1: Getting up to Speed:**
+* [[Wed Jul 13:|Week1A]] Arrays (Tuples, Lists, Dictionaries), Strings, Linked Lists, Stacks, Queues
+* [[Fri Jul 15:|Week1B]] Trees, Graphs, Bit Manipulation
 
 **WEEK 2: More Language Features:**
 * Wed Jul 20: Object-Oriented Design, File I/O & Pandas
