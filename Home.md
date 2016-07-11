@@ -10,7 +10,7 @@
 * Wed Jul 27: Moderate & Hard Exercises from the Book Cracking the Coding Interview
 * Fri Jul 29: Libraries: Mathematics, Algorithms, Threads and Concurrency, Optimization
 
-**WEEK 4 (Jul 31-Aug 6): Linear Algebra & ML/Statistics:**
+**WEEK 4: Linear Algebra & ML/Statistics:**
 * Wed Aug 3: Algebra - Floats, Manipulating Vectors and Matrices
 * Fri Aug 5: ML/Statistics - Linear Regression, SVMs, K-Means Clustering, PCA
 
