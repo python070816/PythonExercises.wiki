@@ -1,22 +1,22 @@
-WEEK 1: Getting up to Speed:
+**WEEK 1: Getting up to Speed:**
 Wed Jul 13: Arrays (Tuples, Lists, Dictionaries), Strings, Linked
 Lists, Stacks, Queues
 Fri Jul 15: Trees, Graphs, Bit Manipulation
 
-WEEK 2: More Language Features:
+**WEEK 2: More Language Features:**
 Wed Jul 20: Object-Oriented Design, File I/O & Pandas
 Fri Jul 22: Recursion and Dynamic Programming, Python Features
 
-WEEK 3: Some Coding Exercises & Libraries:
+**WEEK 3: Some Coding Exercises & Libraries:**
 Wed Jul 27: Moderate & Hard Exercises from the Book Cracking the
 Coding Interview
 Fri Jul 29: Libraries: Mathematics, Algorithms, Threads and
 Concurrency, Optimization
 
-WEEK 4 (Jul 31-Aug 6): Linear Algebra & ML/Statistics:
+**WEEK 4 (Jul 31-Aug 6): Linear Algebra & ML/Statistics:**
 Wed Aug 3: Algebra - Floats, Manipulating Vectors and Matrices
 Fri Aug 5: ML/Statistics - Linear Regression, SVMs, K-Means Clustering, PCA
 
-WEEK 5: Large Data Sets & Finance Applications - TBD:
+**WEEK 5: Large Data Sets & Finance Applications - TBD:**
 Wed Aug 10: Working with datasets such as quandl.com or quantopian.com
 Fri Aug 12: TBD
