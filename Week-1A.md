@@ -5,13 +5,14 @@ A.
 B. You are going to use a "list of lists" to represent a N x N matrix of binary values. Write a function that takes a black and white image represented by an NxN matrix and outputs the image rotated by 90 degrees. Can you do this in place?
 
 Here is a code snippet that initializes a 2 x 2 matrix:
+from random import randint
 # Create a list containing 2 lists, each of 2 items, all set to 0
 w, h = 8, 5. 
 Matrix = [[0 for x in range(w)] for y in range(h)]
-Matrix[0][0] = 1
-Matrix[0][1] = 1
-Matrix[1][0] = 1
-Matrix[1][1] = 1 
+Matrix[0][0] = randint(0,1)
+Matrix[0][1] = randint(0,1)
+Matrix[1][0] = randint(0,1)
+Matrix[1][1] = randint(0,1)
 
 C. Use a dictionary data structure to find the 25 most frequently used words in The Complete Works of William Shakespeare. You can download the input text file here: http://ocw.mit.edu/ans7870/6/6.006/s08/lecturenotes/files/t8.shakespeare.txt. You don't have to remove the legal disclaimer on the top.
 
