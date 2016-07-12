@@ -11,7 +11,7 @@ from random import randint
 # Create a list containing 2 lists, each of 2 items, all set to 0
 w, h = 8, 5
 Matrix = [[0 for x in range(w)] for y in range(h)]
-# Make random initial assignment
+# Use random assignment to create the image for rotation
 Matrix[0][0] = randint(0,1)
 Matrix[0][1] = randint(0,1)
 Matrix[1][0] = randint(0,1)
