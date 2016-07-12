@@ -5,8 +5,8 @@ A.
 B. You are going to use a "list of lists" to represent a N x N matrix of binary values. Write a function that takes a black and white image represented by an NxN matrix and outputs the image rotated by 90 degrees. Can you do this in place?
 
 Here is a code snippet that initializes a 2 x 2 matrix:
-from random import randint
 
+`from random import randint`
 `# Create a list containing 2 lists, each of 2 items, all set to 0`
 `w, h = 8, 5. `
 `Matrix = [[0 for x in range(w)] for y in range(h)]`
