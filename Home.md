@@ -1,3 +1,8 @@
+**REFERENCES**
+* Python Essential Reference by David M. Beazley: compact text that introduces the language
+* Cracking the Coding Interview by Gayle L. McDowell: some of the exercises are from here
+* Official Python Documentation: https://www.python.org/doc/
+
 **WEEK 1: Getting up to Speed:**
 * [[Wed Jul 13:|Week 1A]] Arrays (Tuples, Lists, Dictionaries), Strings, Linked Lists, Stacks, Queues
 * [[Fri Jul 15:|Week 1B]] Trees, Graphs, Bit Manipulation
