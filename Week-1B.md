@@ -12,7 +12,7 @@ DRAFT DRAFT DRAFT: BFS or DFS implementation.
 
 **Exercise 4 - Graphs:**
 
-DRAFT DRAFT DRAFT: Use of the NetworkX graph library to manipulate a large data set.
+DRAFT DRAFT DRAFT: Use of the NetworkX graph library to manipulate a large data set such as one from here https://snap.stanford.edu/about.html
 
 **Exercise 5 - Sets and Bit manipulations:**
 
