@@ -31,14 +31,16 @@ Either use Python's built-in lists (easier), or implement your own class to mani
 ```
 Example: 617 + 295 = 912
 Input: [7, 1, 6] + [5, 9, 2]
-Output [2, 1, 9]```
+Output [2, 1, 9]
+```
 
 Followup: suppose the digits are stored in forward order. Repeat the above problem.
 
 ```
 Example: 617 + 295 = 912
 Input: [6, 1, 7] + [2, 9, 5]
-Output: [9, 1, 2]```
+Output: [9, 1, 2]
+```
 
 **Exercise 4 - Stacks:**
 The list methods make it very easy to use a list as a stack, where the last element added is the first element retrieved (“last-in, first-out”). To add an item to the top of the stack, use `stack.append()`. To retrieve an item from the top of the stack, use `stack.pop()`, and to access the item without removing it use `stack[-1]`. Use `if not stack` to test if the stack is empty.
