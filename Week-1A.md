@@ -56,9 +56,9 @@ Lists do not make efficient queues. Instead we will use `collections.deque` whic
 ```python
 from collections import deque
 d = deque()
-d.append('1')
-d.extend([6,7,8]
-d.append('2')
+d.append(1)
+d.extend([6,7,8])
+d.append(2)
 d.rotate(1)
 d.append(len(d))
 d.extendleft([0])
