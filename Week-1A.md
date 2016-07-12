@@ -1,5 +1,20 @@
 **Exercise 1 Arrays (Tuples, Lists, Dictionaries):**
 
+A. 
+
+B. You are going to use a "list of lists" to represent a N x N matrix of binary values. Write a function that takes a black and white image represented by an NxN matrix and outputs the image rotated by 90 degrees. Can you do this in place?
+
+Here is a code snippet that initializes a 2 x 2 matrix:
+# Create a list containing 2 lists, each of 2 items, all set to 0
+w, h = 8, 5. 
+Matrix = [[0 for x in range(w)] for y in range(h)]
+Matrix[0][0] = 1
+Matrix[0][1] = 1
+Matrix[1][0] = 1
+Matrix[1][1] = 1 
+
+C. Use a dictionary data structure to find the 25 most frequently used words in The Complete Works of William Shakespeare. You can download the input text file here: http://ocw.mit.edu/ans7870/6/6.006/s08/lecturenotes/files/t8.shakespeare.txt. You don't have to remove the legal disclaimer on the top.
+
 **Exercise 2 - Strings:**
 
 A. Given two strings, write a function that decides if one is a permutation of the other. Explore the features of Python to help you write as few lines of code as possible.
@@ -11,4 +26,4 @@ B. Implement a method to perform basic string compression using the counts of re
 **Exercise 4 - Stacks:**
 
 
-**Exercise 3 - Queues:**
+**Exercise 5 - Queues:**
