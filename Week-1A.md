@@ -9,7 +9,7 @@ Here is a code snippet that initializes a 2 x 2 matrix:
 ```python
 from random import randint
 # Create a list containing 2 lists, each of 2 items, all set to 0
-w, h = 8, 5
+w, h = 2, 2
 Matrix = [[0 for x in range(w)] for y in range(h)]
 # Use random assignment to create the image for rotation
 Matrix[0][0] = randint(0,1)
