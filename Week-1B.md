@@ -6,4 +6,4 @@
 
 **Exercise 4 - Graphs:**
 
-**Exercise 5 - Bit manipulations:**
+**Exercise 5 - Sets and Bit manipulations:**
