@@ -1,14 +1,18 @@
-Work in progress...
-
 **Exercise 1 Trees:**
+
 Write a class that implements a binary search tree. The class should allow you to insert an element, remove an element, find an element, find a predecessor and successor, print the number of elements in the tree, and print the content of the tree.
 
 **Exercise 2 - Trees:**
+
 DRAFT DRAFT DRAFT Design an algorithm and write code to find the first common ancestor of two nodes in a binary tree. Avoid storing additional nodes in a data structure. Note: this is not necessarily a binary search tree.
 
 **Exercise 3 - Graphs:**
 
+DRAFT DRAFT DRAFT: BFS or DFS implementation.
+
 **Exercise 4 - Graphs:**
+
+DRAFT DRAFT DRAFT: Use of a graph library and a large data set.
 
 **Exercise 5 - Sets and Bit manipulations:**
 
