@@ -1,6 +1,6 @@
 **Exercise 1 Arrays (Tuples, Lists, Dictionaries):**
 
-A. Write a function that returns true if and only if two lists contain the same elements in the same order. E.g. `['one', 'two', 'three'], ['one', 'two', 'three']` returns true and `['one', 'two', 'three'], ['one', 'three', 'two']` returns false. Write another function that returns true if an only if two lists contain the same elements in any order. E.g. `['one', 'two', 'three'], ['one', 'three', 'two']` returns true and `['one', 'two', 'three'], ['one', 'two', 'three', 'three']` returns false.
+A. Write a function that returns true if and only if two lists contain the same elements in the same order. E.g. `['one', 'two', 'three'], ['one', 'two', 'three']` returns true and `['one', 'two', 'three'], ['one', 'three', 'two']` returns false. Write another function that returns true if two lists contain the same elements in any order. E.g. `['one', 'two', 'three'], ['one', 'three', 'two']` returns true and `['one', 'two', 'three'], ['one', 'two', 'three', 'three']` returns false. Finally, write a function that returns true if the two lists contain the same elements in any order and ignoring duplicity. E.g. `['one', 'two', 'three'], ['two', 'one', 'three', 'three']` returns true and `['one', 'two'], ['one', 'two', 'three']` returns false.
 
 B. You are going to use a "list of lists" to represent a N x N matrix of binary values. Write a function that takes a black and white image represented by an NxN matrix and outputs the image rotated by 90 degrees. Can you do this in place?
 
@@ -28,6 +28,8 @@ B. Implement a method to perform basic string compression using the counts of re
 **Exercise 3 - Linked Lists:**
 
 **Exercise 4 - Stacks:**
+The list methods make it very easy to use a list as a stack, where the last element added is the first element retrieved (“last-in, first-out”). To add an item to the top of the stack, use `stack.append()`. To retrieve an item from the top of the stack, use `stack.pop()` without an explicit index, and to use peek. Use `if not stack` to test if the stack is empty.
 
+Write a program to sort a stack in ascending order (with biggest items on top). You may use at most one additional stack to hold items and only use the above mentioned four operations to manipulate the two stacks.
 
 **Exercise 5 - Queues:**
