@@ -51,4 +51,18 @@ Write a program to sort a stack in ascending order (with biggest items on top). 
 
 **Exercise 5 - Queues:**
 
-Lists do not make efficient queues. Instead we will use `collections.deque` which was designed to have fast appends and pops from both ends.
+Lists do not make efficient queues. Instead we will use `collections.deque` which was designed to have fast appends and pops from both ends. Inspect the following code and write down the result you expect. Run the code to compare.
+
+```python
+from collections import deque
+d = deque()
+d.append('1')
+d.extend([6,7,8]
+d.append('2')
+d.rotate(1)
+d.append(len(d))
+d.extendleft([0])
+d.pop()
+d.popleft()
+d.rotate(-2)
+```
