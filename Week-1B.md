@@ -8,7 +8,7 @@ DRAFT DRAFT DRAFT Design an algorithm and write code to find the first common an
 
 **Exercise 3 - Graphs:**
 
-DRAFT DRAFT DRAFT:
+The code below implements depth first search on a graph and prints the nodes that are in the same connected component as node A.
 
 ```Python
 graph = {'A': set(['B', 'C']),
@@ -31,6 +31,8 @@ def dfs(graph, start):
 
 print dfs(graph, 'A')
 ```
+
+Write a function `bfs(graph,start)` that implements breadth first search. Use the function to find out if a graph contains a cycle.
 
 **Exercise 4 - Graphs:**
 
