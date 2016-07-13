@@ -4,7 +4,7 @@ Write a class that implements a binary search tree. The class should allow you t
 
 **Exercise 2 - Trees:**
 
-DRAFT DRAFT DRAFT Design an algorithm and write code to find the first common ancestor of two nodes in a binary tree. Avoid storing additional nodes in a data structure. Note: this is not necessarily a binary search tree.
+Design an algorithm and write code to find the first common ancestor of two nodes in a binary tree. Avoid storing additional nodes in a data structure. Note: this is not necessarily a binary search tree.
 
 **Exercise 3 - Graphs:**
 
