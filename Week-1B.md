@@ -36,7 +36,7 @@ Write a function `bfs(graph,start)` that implements breadth first search. Use th
 
 **Exercise 4 - Graphs:**
 
-DRAFT DRAFT DRAFT: Use of the NetworkX graph library to manipulate a large data set such as one from here https://snap.stanford.edu/about.html
+DRAFT DRAFT DRAFT: Mini project: use the NetworkX graph library to manipulate a large data set. Go to https://snap.stanford.edu/ and download...
 
 **Exercise 5 - Sets and Bit manipulations:**
 
