@@ -16,7 +16,9 @@ graph = {'A': set(['B', 'C']),
          'C': set(['A', 'F']),
          'D': set(['B']),
          'E': set(['B', 'F']),
-         'F': set(['C', 'E'])}
+         'F': set(['C', 'E']),
+         'G': set(['H']),
+         'H': set(['G'])}
 
 def dfs(graph, start):
     visited, stack = set(), [start]
@@ -27,7 +29,7 @@ def dfs(graph, start):
             stack.extend(graph[vertex] - visited)
     return visited
 
-dfs(graph, 'A')
+print dfs(graph, 'A')
 ```
 
 **Exercise 4 - Graphs:**
