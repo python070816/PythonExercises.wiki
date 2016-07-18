@@ -36,7 +36,7 @@ Write a function `bfs(graph,start)` that implements breadth first search. Use th
 
 **Exercise 4 - Graphs:**
 
-DRAFT DRAFT DRAFT: Mini project: use the NetworkX graph library to manipulate a large data set. Start by exploring the NetworkX library. Examples of use of the library are [here](https://networkx.readthedocs.io/en/stable/examples/). Then download a sample data sets from [here](https://snap.stanford.edu/). One suitable data set is the directed graph of the California road network [here](https://snap.stanford.edu/data/roadNet-CA.html). Read the graph, print the graph properties (see [here](https://networkx.readthedocs.io/en/stable/examples/basic/properties.html)), and plot a degree histogram (see [here](https://networkx.readthedocs.io/en/stable/examples/drawing/degree_histogram.html)).
+Mini project: use the NetworkX graph library to manipulate a large data set. Start by exploring the NetworkX library. Examples of use of the library are [here](https://networkx.readthedocs.io/en/stable/examples/). Then download a sample data sets from [here](https://snap.stanford.edu/). One suitable data set is the directed graph of the California road network [here](https://snap.stanford.edu/data/roadNet-CA.html). Read the graph, print the graph properties (see [here](https://networkx.readthedocs.io/en/stable/examples/basic/properties.html)), and plot a degree histogram (see [here](https://networkx.readthedocs.io/en/stable/examples/drawing/degree_histogram.html)).
 
 **Exercise 5 - Sets and Bit manipulations:**
 
