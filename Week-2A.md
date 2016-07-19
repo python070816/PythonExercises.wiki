@@ -2,7 +2,7 @@
 
 DRAFT DRAFT DRAFT
 
-Create a class called GeometricObject and three classes that inherit from it: Circle, Triangle and Rectangle. The base class GeometricObject has a variable color and methods `getColor()` and `setColor()` that store and retrieve the color of the object. Use the `__init__()` method to set the default color to be white before the setColor method is used for the first time. Use inheritance to create the Circle, Triangle and Rectangle objects and specify their dimensions. Implement a method `area()` that returns the area of the object. Use a property to return the area, i.e., you should be able to access the area by using the command `object.area` rather than `object.area()`.
+Create a class called GeometricObject and three classes that inherit from it: Circle, Triangle and Rectangle. The base class GeometricObject has a variable color and methods `getColor()` and `setColor()` that store and retrieve the color of the object. Use the `__init__()` method to set the default color to be white before the setColor method is used for the first time. Use inheritance to create the Circle, Triangle and Rectangle objects and specify their dimensions. Implement a method `area()` that returns the area of the object. Use a property to return the area, i.e., you should be able to calculate the area by using the command `object.area` rather than `object.area()`.
 
 **Exercise 2 - Operator Overloading in Object Oriented Design:**
 
