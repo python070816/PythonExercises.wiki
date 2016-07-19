@@ -33,6 +33,4 @@ def countdown(n):
 99
 ```
 
-B. A decorator is a function that wraps another function or class to transparently alter or enhance the behavior of the object being wrapped.  
-
-DRAFT DRAFT DRAFT Decorator example. Decorator problem.
+B. Study [[this|http://simeonfranklin.com/blog/2012/jul/1/python-decorators-in-12-steps/]] blog post on decorators. Decorator problem.
