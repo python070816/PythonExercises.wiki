@@ -28,15 +28,17 @@ Create a class that stores a m x n matrix of real numbers. Overload the +, -, an
 
 **Exercise 3 - Python Features and Terminology:**
 
-DRAFT DRAFT DRAFT
-
 Explain the following terms in the context of object oriented programming in Python:
 
-A. What is dynamic binding (polymorphism)?
+A. What is the role of the `__init__()` and `__del__()` methods of a class?
 
-B. Explain the use of the keywords @staticmethod and @classmethod.
+B. How do you initialize and maintain a variable that is shared among all instances of a class? How do you initialize and maintain a variable that is assigned to a specific instance of the class?
 
-D. 
+C. What is dynamic binding (polymorphism)?
+
+D. Explain the use of the decorators @staticmethod and @classmethod.
+
+E. How do you define and use an abstract base class? What is a metaclass?
 
 **Exercise 4 - Pandas I:**
 
