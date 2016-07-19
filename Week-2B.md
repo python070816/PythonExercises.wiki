@@ -14,6 +14,21 @@ You have a stack of n boxes, with widths w_i, heights h_i, and depths d_i. The b
 
 DRAFT DRAFT DRAFT
 
-**Exercise 5 - Functions, Generators and Coroutines:**
+**Exercise 5 - Generators and Coroutines:**
 
-DRAFT DRAFT DRAFT
+A. Instead returning a single value, a function can generate an entire sequence of results if it uses the `yield` statement. Study the example below. Then write a generator for the Fibonacci sequence.
+
+```Python
+def countdown(n):
+  while n > 0:
+    yield n
+    n -= 1
+```
+
+```
+>>> c = countdown(100)
+>>> c.next()
+100
+>>> c.next()
+99
+```
