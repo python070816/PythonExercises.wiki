@@ -1,14 +1,48 @@
-**Exercise 1 - OO Design:**
+**Exercise 1 - Basics Object Oriented Design and Inheritance:**
 
 DRAFT DRAFT DRAFT
 
-**Exercise 2 - OO Python Syntax OOP:**
+Create a class called GeometricObject and three classes that inherit from it: Circle, Triangle and Rectangle. The base class GeometricObject has a variable color and methods `getColor()` and `setColor()` that store and retrieve the color of the object. Use the `__init__()` method to set the default color to be white before the setColor method is used for the first time. Use inheritance to create the Circle, Triangle and Rectangle objects and specify their dimensions. Implement a method `getArea()` that returns the area of the object. Use a property to return area.
+
+**Exercise 2 - Operator Overloading in Object Oriented Design:**
 
 DRAFT DRAFT DRAFT
 
-**Exercise 3 - OO Exercise:**
+Create a class that stores a m x n matrix of real numbers. Overload the +, -, and * operators to allow matrix addition, subtraction and multiplication. When you are done run the following methods to test your implementation:
+
+```Python
+    def testAdd(self):
+        m1 = Matrix.fromList([[1, 2, 3], [4, 5, 6]])
+        m2 = Matrix.fromList([[7, 8, 9], [10, 11, 12]])        
+        m3 = m1 + m2
+        self.assertTrue(m3 == Matrix.fromList([[8, 10, 12], [14,16,18]]))
+
+    def testSub(self):
+        m1 = Matrix.fromList([[1, 2, 3], [4, 5, 6]])
+        m2 = Matrix.fromList([[7, 8, 9], [10, 11, 12]])        
+        m3 = m2 - m1
+        self.assertTrue(m3 == Matrix.fromList([[6, 6, 6], [6, 6, 6]]))
+
+    def testMul(self):
+        m1 = Matrix.fromList([[1, 2, 3], [4, 5, 6]])
+        m2 = Matrix.fromList([[7, 8], [10, 11], [12, 13]])
+        self.assertTrue(m1 * m2 == Matrix.fromList([[63, 69], [150, 165]]))
+        self.assertTrue(m2 * m1 == Matrix.fromList([[39, 54, 69], [54, 75, 96], [64, 89, 114]]))
+```
+
+**Exercise 3 - Python Features and Terminology:**
 
 DRAFT DRAFT DRAFT
+
+Explain the following terms in the context of object oriented programming in Python:
+
+A. Dynamic binding (polymorphism)
+
+B. @staticmethod
+
+C. @classmethod
+
+D. 
 
 **Exercise 4 - Simple File I/O**
 
