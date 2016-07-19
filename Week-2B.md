@@ -1,16 +1,16 @@
-**Exercise 1 - Title:**
+**Exercise 1 - Recursion I:**
 
 DRAFT DRAFT DRAFT
 
-**Exercise 2 - Title:**
+**Exercise 2 - Recursion II:**
 
 DRAFT DRAFT DRAFT
 
-**Exercise 3 - Title:**
+**Exercise 3 - Dynamic Programming I:**
 
 DRAFT DRAFT DRAFT
 
-**Exercise 4 - Title:**
+**Exercise 4 - Dynamic Programming II:**
 
 DRAFT DRAFT DRAFT
 
