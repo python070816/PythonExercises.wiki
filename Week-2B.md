@@ -14,6 +14,6 @@ DRAFT DRAFT DRAFT
 
 DRAFT DRAFT DRAFT
 
-**Exercise 5 - Title:**
+**Exercise 5 - Functions, Generators and Coroutines:**
 
 DRAFT DRAFT DRAFT
