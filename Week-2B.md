@@ -4,13 +4,13 @@ Given an infinite number of quarters (25 cents), dimes (10 cents), nickels (5 ce
 
 **Exercise 2 - Recursion & Dynamic Programming II:**
 
-DRAFT DRAFT DRAFT
+Given an M x N matrix in which each row and each column is sorted in ascending order, write a method to find an element.
 
 **Exercise 3 - Recursion & Dynamic Programming III:**
 
 You have a stack of n boxes, with widths w_i, heights h_i, and depths d_i. The boxes cannot be rotated and can only be stacked on top of one another if each box in the stack is strictly larger than the box above it in width, height, and depth. Implement a method to build the tallest stack possible, where the height of a stack is the sum of the heights of each box.
 
-**Exercise 4 - Science Application of Dynamic Programming:**
+**Exercise 4 - Science Application - Dynamic Programming:**
 
 DRAFT DRAFT DRAFT
 
