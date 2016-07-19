@@ -14,7 +14,7 @@ You have a stack of n boxes, with widths w_i, heights h_i, and depths d_i. The b
 
 DRAFT DRAFT DRAFT
 
-**Exercise 5 - Generators and Coroutines:**
+**Exercise 5 - Generators and Decorators:**
 
 A. Instead returning a single value, a function can generate an entire sequence of results if it uses the `yield` statement. Study the example below. Then write a generator for the Fibonacci sequence.
 
@@ -32,3 +32,7 @@ def countdown(n):
 >>> c.next()
 99
 ```
+
+B. A decorator is a function that wraps another function or class to transparently alter or enhance the behavior of the object being wrapped.  
+
+DRAFT DRAFT DRAFT Decorator example. Decorator problem.
