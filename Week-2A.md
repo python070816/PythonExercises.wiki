@@ -36,7 +36,7 @@ B. How do you initialize and maintain a variable that is shared among all instan
 
 C. What is dynamic binding (polymorphism)?
 
-D. Explain the use of the decorators @staticmethod and @classmethod.
+D. Explain the use of the decorators `@staticmethod` and `@classmethod`.
 
 E. How do you define and use an abstract base class? What is a metaclass?
 
