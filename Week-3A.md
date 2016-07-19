@@ -10,10 +10,13 @@ DRAFT DRAFT DRAFT
 
 DRAFT DRAFT DRAFT
 
-**Exercise 4 - Title:**
+**Exercise 4 - Hard:**
 
-DRAFT DRAFT DRAFT
+Given a list of words, write a program to find the longest word made of other words in the list.
 
-**Exercise 5 - Title:**
+EXAMPLE:
 
-DRAFT DRAFT DRAFT
+
+**Exercise 5 - Hard:**
+
+Given an N x N matrix of positive and negative integers, write code to find the submatrix with the largest possible sum.
