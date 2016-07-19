@@ -8,8 +8,8 @@
 * [[Fri Jul 15:|Week 1B]] Trees, Graphs, Sets and Bit Manipulation
 
 **WEEK 2: More Language Features:**
-* Wed Jul 20: Object-Oriented Design, File I/O & Pandas
-* Fri Jul 22: Recursion and Dynamic Programming, Python Features
+* [[Wed Jul 20:|Week 2A]] Object-Oriented Design, File I/O & Pandas
+* [[Fri Jul 22:|Week 2B]] Recursion and Dynamic Programming, Python Features
 
 **WEEK 3: Some Coding Exercises & Libraries:**
 * Wed Jul 27: Moderate & Hard Exercises from the Book Cracking the Coding Interview
