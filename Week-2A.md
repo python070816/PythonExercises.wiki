@@ -1,12 +1,8 @@
 **Exercise 1 - Basics Object Oriented Design and Inheritance:**
 
-DRAFT DRAFT DRAFT
-
 Create a class called GeometricObject and three classes that inherit from it: Circle, Triangle and Rectangle. The base class GeometricObject has a variable color and methods `getColor()` and `setColor()` that store and retrieve the color of the object. Use the `__init__()` method to set the default color to be white before the setColor method is used for the first time. Use inheritance to create the Circle, Triangle and Rectangle objects and specify their dimensions. Implement a method `area()` that returns the area of the object. Use a property to return the area, i.e., you should be able to calculate the area by using the command `object.area` rather than `object.area()`.
 
 **Exercise 2 - Operator Overloading in Object Oriented Design:**
-
-DRAFT DRAFT DRAFT
 
 Create a class that stores a m x n matrix of real numbers. Overload the +, -, and * operators to allow matrix addition, subtraction and multiplication. When you are done run the following methods to test your implementation:
 
@@ -36,20 +32,18 @@ DRAFT DRAFT DRAFT
 
 Explain the following terms in the context of object oriented programming in Python:
 
-A. Dynamic binding (polymorphism)
+A. What is dynamic binding (polymorphism)?
 
-B. @staticmethod
-
-C. @classmethod
+B. Explain the use of the keywords @staticmethod and @classmethod.
 
 D. 
 
-**Exercise 4 - Simple File I/O**
+**Exercise 4 - Pandas I:**
 
 DRAFT DRAFT DRAFT
 
 
 
-**Exercise 5 - Pandas:**
+**Exercise 5 - Pandas II:**
 
 DRAFT DRAFT DRAFT
