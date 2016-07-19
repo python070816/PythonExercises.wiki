@@ -12,7 +12,7 @@
 * [[Fri Jul 22:|Week 2B]] Recursion and Dynamic Programming, Python Features
 
 **WEEK 3: Some Coding Exercises & Libraries:**
-* Wed Jul 27: Moderate & Hard Exercises from the Book Cracking the Coding Interview
+* [[Wed Jul 27:|Week 3A]] Moderate & Hard Exercises from the Book Cracking the Coding Interview
 * Fri Jul 29: Libraries: Mathematics, Algorithms, Threads and Concurrency, Optimization
 
 **WEEK 4: Linear Algebra & ML/Statistics:**
