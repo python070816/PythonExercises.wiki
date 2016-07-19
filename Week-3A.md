@@ -1,12 +1,14 @@
-**Exercise 1 - Moderate:**
+**Exercise 1 - Easy:**
 
-....
+Implement a MyQueue class which implements a queue using two stacks.
 
-**Exercise 2 - Title:**
+**Exercise 2 - Moderate:**
 
-DRAFT DRAFT DRAFT
+A. Write a function that tests if a given integer n is prime.
 
-**Exercise 3 - Title:**
+B. Write a function that generates all primes up to a given integer n.
+
+**Exercise 3 - Moderate:**
 
 DRAFT DRAFT DRAFT
 
