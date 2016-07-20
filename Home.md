@@ -8,7 +8,7 @@
 * [[Fri Jul 15:|Week 1B]] Trees, Graphs, Sets and Bit Manipulation
 
 **WEEK 2: More Language Features:**
-* [[Wed Jul 20:|Week 2A]] Object-Oriented Design, File I/O & Pandas
+* [[Wed Jul 20:|Week 2A]] Object-Oriented Design, Algebra (Floats, Vectors, Matrices)
 * [[Fri Jul 22:|Week 2B]] Recursion and Dynamic Programming, Python Features
 
 **WEEK 3: Some Coding Exercises & Libraries:**
@@ -16,7 +16,7 @@
 * Fri Jul 29: Libraries: Mathematics, Algorithms, Threads and Concurrency, Optimization
 
 **WEEK 4: Linear Algebra & ML/Statistics:**
-* Wed Aug 3: Algebra - Floats, Manipulating Vectors and Matrices
+* Wed Aug 3: I/O & Pandas
 * Fri Aug 5: ML/Statistics - Linear Regression, SVMs, K-Means Clustering, PCA
 
 **WEEK 5: Large Data Sets & Finance Applications - TBD:**
