@@ -52,7 +52,7 @@ C. Use the random module and write a function stats101() that does the following
 
 D. Repeat exercise C but this time generate the 100 numbers with Gaussian distribution with mean (a + b) / 2 and standard deviation (b - a) / 10.
 
-E. Use Python as a calculator to calculate e^5 - ln(23456) + log_10(100000).
+E. Use Python as a calculator to calculate e^5 - ln(12345) + log_10(100000) - sqrt(6789).
 
 **Exercise 5 - Algebra (Vectors and Matrices):**
 
