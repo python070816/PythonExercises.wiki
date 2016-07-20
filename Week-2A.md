@@ -44,6 +44,16 @@ E. How do you define and use an abstract base class? What is a metaclass?
 
 DRAFT DRAFT DRAFT
 
+A. Use the math module to write a function surface() that returns the surface area of a cone. The parameters of the function are the radius and height of the cone.
+
+B. Use the numbers module to write a function complex_sum() that accepts a list of complex numbers as a parameter and returns their sum.
+
+C. Use the random module and write a function stats101() that does the following. It accepts 2 parameters a and b and generates 100 random integers where each of the integers x is in the range a <= x <= b. Store the integers and calculate the mean, median, minimum, maximum, standard deviation and variance.
+
+D. Repeat exercise C but this time generate the 100 numbers with Gaussian distribution with mean (a + b) / 2 and standard deviation (b - a) / 10.
+
+E. Use Python as a calculator to calculate e^5 - ln(23456) + log_10(100000).
+
 **Exercise 5 - Algebra (Vectors and Matrices):**
 
 DRAFT DRAFT DRAFT
