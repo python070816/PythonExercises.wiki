@@ -42,8 +42,6 @@ E. How do you define and use an abstract base class? What is a metaclass?
 
 **Exercise 4 - Mathematics:**
 
-DRAFT DRAFT DRAFT
-
 A. Use the math module to write a function surface() that returns the surface area of a cone. The parameters of the function are the radius and height of the cone.
 
 B. Use the numbers module to write a function complex_sum() that accepts a list of complex numbers as a parameter and returns their sum.
