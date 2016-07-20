@@ -4,7 +4,7 @@ Create a class called GeometricObject and three classes that inherit from it: Ci
 
 **Exercise 2 - Operator Overloading in Object Oriented Design:**
 
-Create a class that stores a m x n matrix of real numbers. Overload the +, -, and * operators to allow matrix addition, subtraction and multiplication. When you are done run the following methods to test your implementation:
+Create your own class that stores a m x n matrix of real numbers. Overload the +, -, and * operators to allow matrix addition, subtraction and multiplication. When you are done run the following methods to test your implementation:
 
 ```Python
     def testAdd(self):
@@ -40,12 +40,10 @@ D. Explain the use of the decorators `@staticmethod` and `@classmethod`.
 
 E. How do you define and use an abstract base class? What is a metaclass?
 
-**Exercise 4 - Pandas I:**
+**Exercise 4 - Mathematics:**
 
 DRAFT DRAFT DRAFT
 
-
-
-**Exercise 5 - Pandas II:**
+**Exercise 5 - Algebra (Vectors and Matrices):**
 
 DRAFT DRAFT DRAFT
