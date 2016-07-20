@@ -57,3 +57,13 @@ E. Use Python as a calculator to calculate e^5 - ln(12345) + log_10(100000) - sq
 DRAFT DRAFT DRAFT
 
 Explore the numpy.linalg module [[here|http://docs.scipy.org/doc/numpy/reference/routines.linalg.html]].
+
+A. Norms of vectors a = ..., b = ....
+
+B. Encode matrices A = ... B = .... Calculate A * B, 5 * A, A^-1, A^T, det(A).
+
+C. Test if the following matrices are Hermitian: diag(...), ..., ....
+
+D. SVD application.
+
+E. Solve equations.
