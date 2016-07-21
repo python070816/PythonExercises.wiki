@@ -26,6 +26,8 @@ Create your own class that stores a m x n matrix of real numbers. Overload the +
         self.assertTrue(m2 * m1 == Matrix.fromList([[39, 54, 69], [54, 75, 96], [64, 89, 114]]))
 ```
 
+Note that in the above the rows of the matrices are enclosed in the inner brackets separated by commas. 
+
 **Exercise 3 - Python Features and Terminology:**
 
 Explain the following terms in the context of object oriented programming in Python:
@@ -54,16 +56,14 @@ E. Use Python as a calculator to calculate e^5 - ln(12345) + log_10(100000) - sq
 
 **Exercise 5 - Algebra (Vectors and Matrices):**
 
-DRAFT DRAFT DRAFT
-
 Explore the numpy.linalg module [[here|http://docs.scipy.org/doc/numpy/reference/routines.linalg.html]].
 
-A. Norms of vectors a = ..., b = ....
+A. Calculate the L2 norm of vector (1.752, 9.546, 4.522). Write a function that calculates the distance of 2 points in 3-D space that are specified by their coordinates (xa, ya, za) and (xb, yb, zb).
 
-B. Encode matrices A = ... B = .... Calculate A * B, 5 * A, A^-1, A^T, det(A).
+B. Encode matrices A = (8 11 2 8; 0 -7 2 -1; -3 -7 2 1; 1 1 2 4) and B = (1 -2 0 5; 0 7 1 5; 0 4 4 0; 0 0 0 2). Here the rows of the matrices are separated by semicolons. Then calculate A * B, 5 * A, B^-1, 7 * (A * B)^T, det(B).
 
-C. Test if the following matrices are Hermitian: diag(...), ..., ....
+C. Solve this set of linear equations: x−z+3y=4, z=3y, y−x=5z.
 
-D. SVD application.
+D. Perform singular value decomposition (SVD) on the matrix A = (3 1 1; -1 3 1).
 
-E. Solve equations.
+E. Verify that the following matrix is hermitian: H = (3, 1 - i; 1 + i, 2). Find its eigenvalues and eigenvectors and verify that the eigenvectors are orthogonal.
