@@ -8,7 +8,9 @@ DRAFT DRAFT DRAFT
 
 DRAFT DRAFT DRAFT
 
-277
+A. We will use the re module to perform regular-expression pattern matching and replacement in strings. 281
+
+B. We will use the string module to manipulate strings.
 
 **Exercise 3 - Threads and Concurrency I:**
 
