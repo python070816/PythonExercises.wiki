@@ -1,19 +1,27 @@
-**Exercise 1 - Title:**
+**Exercise 1 - Algorithms:**
 
 DRAFT DRAFT DRAFT
 
-**Exercise 2 - Title:**
+257
+
+**Exercise 2 - Strings and Pattern Matching:**
 
 DRAFT DRAFT DRAFT
 
-**Exercise 3 - Title:**
+277
+
+**Exercise 3 - Threads and Concurrency I:**
 
 DRAFT DRAFT DRAFT
 
-**Exercise 4 - Title:**
+413
+
+**Exercise 4 - Threads and Concurrency II:**
 
 DRAFT DRAFT DRAFT
 
-**Exercise 5 - Title:**
+413
+
+**Exercise 5 - Optimization (Linear Programming):**
 
 DRAFT DRAFT DRAFT
