@@ -13,7 +13,7 @@
 
 **WEEK 3: Some Coding Exercises & Libraries:**
 * [[Wed Jul 27:|Week 3A]] Moderate & Hard Exercises from the Book Cracking the Coding Interview
-* Fri Jul 29: Libraries: Algorithms, Strings, Threads and Concurrency, Optimization
+* [[Fri Jul 29:|Week 3B]] Libraries: Algorithms, Strings, Threads and Concurrency, Optimization
 
 **WEEK 4: Data Processing, ML/Statistics:**
 * Wed Aug 3: I/O & Pandas
