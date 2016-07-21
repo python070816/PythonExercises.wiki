@@ -24,4 +24,6 @@ DRAFT DRAFT DRAFT
 
 **Exercise 5 - Optimization (Linear Programming):**
 
-DRAFT DRAFT DRAFT
+Learn how to use the scipy.optimize.linprog module to solve linear programs. Formulate and solve the following problem as a linear program:
+
+Suppose that a farmer has a piece of farm land, say A square miles large, to be planted with either wheat or barley or some combination of the two. The farmer has a limited permissible amount F of fertilizer and P of insecticide which can be used, each of which is required in different amounts per unit area for wheat (F1, P1) and barley (F2, P2). Let S1 be the selling price of wheat, and S2 the price of barley, and denote the area planted with wheat and barley as x1 and x2 respectively. Find the optimal area to plant with wheat and barley.
