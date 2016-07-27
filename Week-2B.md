@@ -36,4 +36,4 @@ def countdown(n):
 99
 ```
 
-B. Study [[this|http://simeonfranklin.com/blog/2012/jul/1/python-decorators-in-12-steps/]] blog post on decorators. DRAFT DRAFT DRAFT Decorator problem.
+B. Study [[this|http://simeonfranklin.com/blog/2012/jul/1/python-decorators-in-12-steps/]] blog post on decorators. You will create your own memoization decorator that remembers the results of previous function calls and if the function is called again with the same parameter the result is retrieved from the cache. First create a recursive function `recursive_factorial(n)` that calculates the factorial n! Test that it works for small n, but fails for some large n (typically above 1,000) due to exceeding the maximum recursion limit. Then create your memoization decorator and demonstrate that it works as intended.  Finally, use the built in @memoize decorator and check that it behaves identically.
