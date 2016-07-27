@@ -12,13 +12,10 @@ You have a stack of n boxes, with widths w_i, heights h_i, and depths d_i. The b
 
 **Exercise 4 - Science Application - Dynamic Programming:**
 
-DRAFT DRAFT DRAFT
-
 A simple similarity test of two DNA sequences searches for the longest common subsequence (LCS). In the LCS problem, we are given two character strings, X = x(0)x(1)x(2) ··· x(n−1) and Y = y(0)y(1)y(2) ··· y(m−1), over some alphabet (such as the alphabet {A,C,G,T} representing a nucleotide sequence, or an alphabet representing amino acids) and are asked to find a longest string S that is a subsequence of both X and Y. The longer the string the greater the similarity. One way to solve the longest common subsequence problem is to enumerate all subsequences of X and take the largest one that is also a subsequence of Y. Since each character of X is either in or not in a subsequence, there are potentially 2^n different subsequences of X, each of which requires O(m) time to determine whether it is a subsequence of Y. Thus, this brute-force approach yields an exponential-time algorithm that runs in O(2^(n)m) time, which is very inefficient. Fortunately, the LCS problem is efficiently solvable using dynamic programming. 
 
 Implement the LCS problem using dynamic programming and estimate the running time using the big O notation. To
 show that your program works, test it on the same sequences LYMLEKCLGPAFTPATRAAWSQLYGAV and LYMLFTPAFTPATRAAASQL.
-
 
 **Exercise 5 - Generators and Decorators:**
 
