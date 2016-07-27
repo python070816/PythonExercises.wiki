@@ -1,8 +1,6 @@
-**Exercise 1 - Algorithms:**
+**Exercise 1 - Algorithms - Sorting:**
 
-DRAFT DRAFT DRAFT
-
-257
+In this exercise you will explore the built-in sort() method. First use object oriented programming and write a class that represents an address book capable of storing multiple records. Each record in the address book contains a name, telephone number, and street address including the ZIP code in the standard US format ddddd. Sort the records using Python's built in sort() method based on the ZIP code. If there are multiple records with the same ZIP code sort these records according to the names. If there are multiple records with the same ZIP code and same name they can remain in an arbitrary order. Your implementation will most likely involve sorting a list of objects based on the attributes of the objects.
 
 **Exercise 2 - Strings and Pattern Matching:**
 
