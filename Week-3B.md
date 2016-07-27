@@ -8,9 +8,12 @@ DRAFT DRAFT DRAFT
 
 DRAFT DRAFT DRAFT
 
-A. We will use the string module to manipulate strings.
+A. We will use Python's built-in strings or the string module to manipulate strings. Write code (typically just one line of code) that manipulates a string as follows:
 
-B. We will use the re module to perform regular-expression pattern matching and replacement in strings.
+* One 
+* Two
+
+B. We will use the re module to perform regular-expression pattern matching and replacement in strings. Read an input file which contains one calendar date per line. The dates can be in any of the following formats: mm/dd/yy, mm/dd/yyyy, mm-dd-yy, or mm-dd-yyyy. Convert the dates to the mm/dd/yyyy format and print them into an output file.
 
 **Exercise 3 - Threads and Concurrency I:**
 
