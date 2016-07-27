@@ -6,15 +6,13 @@ DRAFT DRAFT DRAFT
 
 **Exercise 2 - Strings and Pattern Matching:**
 
-DRAFT DRAFT DRAFT
+We will use Python's built-in strings or the string module to manipulate strings. The re module can be also used to perform regular-expression pattern matching and replacement in strings.  Write code (typically just one line of code or a short function) that manipulates a given string as follows:
 
-A. We will use Python's built-in strings or the string module to manipulate strings. Write code (typically just one line of code or a short function) that manipulates a given string as follows:
-
-* Converts all letters in the string to capitals
-* Returns true if the string only consists of alphanumeric 
-
-B. We will use the re module to perform regular-expression pattern matching and replacement in strings. 
-* Read an input file which contains one calendar date per line. The dates can be in any of the following formats: mm/dd/yy, mm/dd/yyyy, mm-dd-yy, or mm-dd-yyyy. Convert the dates to the mm/dd/yyyy format and print them into an output file.
+* Converts all letters in the string to capitals.
+* Returns true if the string only consists of alphanumeric characters.
+* Checks if a string contains a properly formated IP address (such as 69.89.31.226).
+* Returns a substring consisting of the first eight characters if an only if the original string contains at least 8 characters.
+* Reads an input file which contains one calendar date per line. The dates can be in any of the following formats: mm/dd/yy, mm/dd/yyyy, mm-dd-yy, or mm-dd-yyyy. Convert the dates to the mm/dd/yyyy format and print them into an output file.
 * Write a function that checks if a password satisfies security requirements. The requirements are as follows. The password must be at least 8 characters long, contain at least one lower case letter, one upper case letter, and one special character from the set !@#$%^&*(). It must not contain any other characters. Furthermore, the password must not be equal to Passw0rd, Pas$word, Pas$w0rd, Pa$sword, Pa$sw0rd, Pa$$word, or Pa$$w0rd.
 
 **Exercise 3 - Threads and Concurrency I:**
