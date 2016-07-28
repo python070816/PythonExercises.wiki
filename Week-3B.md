@@ -19,7 +19,7 @@ In this exercise you will explore how to run a lengthy calculation faster on a m
 
 First you will create a test program that performs a lengthy calculation that can be easily parallelized. Monte Carlo calculations are good candidates. Read how to estimate Pi using Monte Carlo [[here|http://polymer.bu.edu/java/java/montepi/MontePi.html]] and implement the Pi estion in Python. After testing your code parallelize it. Use the Process class in the multiprocessing module to start several processes that perform the calculation in parallel. Use interprocess communication to communicate the results from the individual processes back to the original caller and calculate the Pi estimate. If you have a multi-core machine make sure the processes are running simultaneously.
 
-**Exercise 4 - Threads and Concurrency:**
+**Exercise 4 - Debugging and Profiling:**
 
 DRAFT DRAFT DRAFT
 
