@@ -13,13 +13,13 @@ We will use Python's built-in strings or the string module to manipulate strings
 * Reads an input file which contains one calendar date per line. The dates can be in any of the following formats: mm/dd/yy, mm/dd/yyyy, mm-dd-yy, or mm-dd-yyyy. Convert the dates to the mm/dd/yyyy format and print them into an output file.
 * Write a function that checks if a password satisfies security requirements. The requirements are as follows. The password must be at least 8 characters long, contain at least one lower case letter, one upper case letter, and one special character from the set !@#$%^&*(). It must not contain any other characters. Furthermore, the password must not be equal to Passw0rd, Pas$word, Pas$w0rd, Pa$sword, Pa$sw0rd, Pa$$word, or Pa$$w0rd.
 
-**Exercise 3 - Threads and Concurrency I:**
+**Exercise 3 - Multiprocessing:**
 
-DRAFT DRAFT DRAFT
+In this exercise you will explore how to run a lengthy calculation faster on a multi-core machine. Python's interpreter only allows a single thread to execute at the same time. However, to use multiple cores simultaneously you can use multiple subprocesses with message passing defined in the subprocess module.
 
-413
+First you will create a test program that performs a lengthy calculation that can be easily parallelized. Monte Carlo calculations are good candidates. Read how to estimate Pi using Monte Carlo [[here|http://polymer.bu.edu/java/java/montepi/MontePi.html] and implement the Pi estion in Python. After testing your code parallelize it. Use the Process class in the multiprocessing module to start several processes that perform the calculation in parallel. Use interprocess communication to communicate the results from the individual processes back to the original caller and calculate the Pi estimate. If you have a multi-core machine make sure the processes are running simultaneously.
 
-**Exercise 4 - Threads and Concurrency II:**
+**Exercise 4 - Threads and Concurrency:**
 
 DRAFT DRAFT DRAFT
 
