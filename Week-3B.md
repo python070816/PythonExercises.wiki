@@ -19,12 +19,14 @@ In this exercise you will explore how to run a lengthy calculation faster on a m
 
 First you will create a test program that performs a lengthy calculation that can be easily parallelized. Monte Carlo calculations are good candidates. Read how to estimate Pi using Monte Carlo [[here|http://polymer.bu.edu/java/java/montepi/MontePi.html]] and implement the Pi estion in Python. After testing your code parallelize it. Use the Process class in the multiprocessing module to start several processes that perform the calculation in parallel. Use interprocess communication to communicate the results from the individual processes back to the original caller and calculate the Pi estimate. If you have a multi-core machine make sure the processes are running simultaneously.
 
-**Exercise 4 - Debugging and Profiling:**
+**Exercise 4 - Plots:**
 
-DRAFT DRAFT DRAFT
-
-413
-
+Learn how to plot in Python. See e.g. here http://www.scipy-lectures.org/intro/matplotlib/matplotlib.html. Prepare the following plots and add titles and labels as appropriate. 
+*Display the following functions on a single plot: cos2x, ln (1+x), 0.25 x^3 - x^2 + 8.
+*Reproduce the scatter plot [[here|http://www.seattlecentral.edu/qelp/sets/001/001.html].
+*Reproduce the histogram [[here|http://www.seattlecentral.edu/qelp/sets/049/049.html]].
+*Plot a pie chart with the title “Browser Usage for April 2012” depicting the following data: Internet Explorer 18.3%, Firefox 35.8%, Chrome 38.3%, Safari 4.5%, Opera 2.3%.
+ 
 **Exercise 5 - Optimization (Linear Programming):**
 
 Learn how to use the scipy.optimize.linprog module to solve linear programs. Formulate and solve the following problem as a linear program:
