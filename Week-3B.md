@@ -21,11 +21,12 @@ First you will create a test program that performs a lengthy calculation that ca
 
 **Exercise 4 - Plots:**
 
-Learn how to plot in Python. See e.g. here http://www.scipy-lectures.org/intro/matplotlib/matplotlib.html. Prepare the following plots and add titles and labels as appropriate. 
-*Display the following functions on a single plot: cos2x, ln (1+x), 0.25 x^3 - x^2 + 8.
-*Reproduce the scatter plot [[here|http://www.seattlecentral.edu/qelp/sets/001/001.html].
-*Reproduce the histogram [[here|http://www.seattlecentral.edu/qelp/sets/049/049.html]].
-*Plot a pie chart with the title “Browser Usage for April 2012” depicting the following data: Internet Explorer 18.3%, Firefox 35.8%, Chrome 38.3%, Safari 4.5%, Opera 2.3%.
+Learn how to plot in Python. See e.g. [[here|http://www.scipy-lectures.org/intro/matplotlib/matplotlib.html]]. Prepare the following plots and add titles and labels as appropriate. 
+
+* Display the following functions on a single plot: cos2x, ln (1+x), 0.25 x^3 - x^2 + 8.
+* Reproduce the scatter plot [[here|http://www.seattlecentral.edu/qelp/sets/001/001.html]].
+* Reproduce the histogram [[here|http://www.seattlecentral.edu/qelp/sets/049/049.html]].
+* Plot a pie chart with the title “Browser Usage for April 2012” depicting the following data: Internet Explorer 18.3%, Firefox 35.8%, Chrome 38.3%, Safari 4.5%, Opera 2.3%.
  
 **Exercise 5 - Optimization (Linear Programming):**
 
