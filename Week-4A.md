@@ -11,7 +11,7 @@ This exercise is deliberately open-ended so that you can experiment with all of 
 
 **Data**
 
-Download the data [[here|www.michelecoscia.com/wp-content/uploads/2013/02/supermarket_data.zip]].
+Download the data here: www.michelecoscia.com/wp-content/uploads/2013/02/supermarket_data.zip.
 
 The data records the supermarket purchases of 60,366 customers between January 2007 and December 2011. More details, and a description of the data, can be found [[here|http://www.michelecoscia.com/?page_id=379]]. (Note: accessing this link from the intranet comes to a security warning page). The data is distributed as three space-delimited text files, in a zip archive. 
 
